@@ -1,0 +1,1874 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-02-15T22:32:42.257337" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\devlopment\robot-projects\CRM2\tests">
+<suite id="s1-s1" name="TestSuite" source="C:\devlopment\robot-projects\CRM2\tests\TestSuite.robot">
+<kw name="Test Suite Start" owner="Common" type="SETUP">
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-02-15T22:32:42.643781" elapsed="0.000770"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:42.642703" elapsed="0.002110"/>
+</kw>
+<test id="s1-s1-t1" name="Home page should load" line="20">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:42.646474" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:32:42.646225" elapsed="4.525167"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:32:47.171778" elapsed="0.033210"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:42.645930" elapsed="4.559259"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:47.206337" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:32:47.206016" elapsed="1.096720"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:47.205514" elapsed="1.097555"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:42.645600" elapsed="5.657658"/>
+</kw>
+<kw name="User examines home page contents" owner="App">
+<kw name="Elements should exist per requirements" owner="LandingPage">
+<kw name="Verify The Header Text" owner="LandingPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${LANDING_PAGE_HEADER_TEXT}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:32:48.306973" elapsed="0.025133"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:48.355646" level="INFO">Current page contains text 'Customers Are Priority One!'.</msg>
+<arg>${LANDING_PAGE_HEADER_TEXT}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:32:48.332705" elapsed="0.023206"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:48.306073" elapsed="0.050143"/>
+</kw>
+<kw name="Verify The Sign In button" owner="LandingPage">
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:48.380677" level="INFO">Current page contains element 'id=SignIn'.</msg>
+<arg>${LANDING_PAGE_SIGN_IN_LOCATOR}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:32:48.357699" elapsed="0.023239"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:48.382394" level="INFO">Verifying element 'id=SignIn' contains exact text 'Sign In'.</msg>
+<arg>${LANDING_PAGE_SIGN_IN_LOCATOR}</arg>
+<arg>${LANDING_PAGE_SIGN_IN_LOCATOR_TEXT}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:32:48.381469" elapsed="0.046496"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:48.356827" elapsed="0.071429"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:48.304962" elapsed="0.123527"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:48.304080" elapsed="0.124625"/>
+</kw>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:32:48.430267" elapsed="2.210699"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:48.429756" elapsed="2.211681"/>
+</kw>
+<doc>Docs</doc>
+<tag>1001</tag>
+<tag>Home</tag>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-02-15T22:32:42.644913" elapsed="7.997365"/>
+</test>
+<test id="s1-s1-t2" name="Login should succeed with valid credentials" line="25">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:50.651877" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:32:50.650793" elapsed="1.199850"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:32:51.850995" elapsed="0.037313"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:50.649036" elapsed="1.239407"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:51.889173" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:32:51.888994" elapsed="1.087277"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:51.888653" elapsed="1.087796"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:50.647714" elapsed="2.328818"/>
+</kw>
+<kw name="Click Login link" owner="App">
+<kw name="Click On Sign In Link Button" owner="LandingPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:52.980652" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:32:52.980080" elapsed="2.335687"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:52.979284" elapsed="2.336747"/>
+</kw>
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:32:55.317435" elapsed="0.029145"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:55.363845" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:32:55.346968" elapsed="0.017015"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:55.422267" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:32:55.364261" elapsed="0.058139"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:55.422956" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:32:55.422642" elapsed="0.049123"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:55.316513" elapsed="0.155507"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'remember me'">
+<kw name="Login page loads with email pre-populated" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:32:55.473178" elapsed="0.000098"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:32:55.472286" elapsed="0.001090"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:32:55.472203" elapsed="0.001355"/>
+</if>
+<arg>normal</arg>
+<status status="PASS" start="2026-02-15T22:32:52.978087" elapsed="2.495663"/>
+</kw>
+<kw name="Type valid login credentials" owner="App">
+<kw name="Type A Valid Login" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:55.476933" level="INFO">Typing text 'admin@admin.com' into text field 'id=email-id'.</msg>
+<arg>id=email-id</arg>
+<arg>${login}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:32:55.476417" elapsed="0.292162"/>
+</kw>
+<arg>${login}</arg>
+<status status="PASS" start="2026-02-15T22:32:55.475729" elapsed="0.293128"/>
+</kw>
+<kw name="Type A Valid Password" owner="LoginPage">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:55.770617" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-02-15T22:32:55.840087" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:32:55.770124" elapsed="0.135211"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2026-02-15T22:32:55.769363" elapsed="0.136107"/>
+</kw>
+<arg>${LOGIN}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-02-15T22:32:55.474691" elapsed="0.430854"/>
+</kw>
+<kw name="Click Submit button" owner="App">
+<kw name="Click On Submit Button" owner="LoginPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:55.907313" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:32:55.907002" elapsed="0.113941"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:55.906604" elapsed="0.114570"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'valid'">
+<kw name="Contact Page Loaded" owner="ContactPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Our Happy Customers</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:32:56.022680" elapsed="0.463578"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:56.506197" level="INFO">Current page contains text 'Our Happy Customers'.</msg>
+<arg>Our Happy Customers</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:32:56.486669" elapsed="0.019704"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:56.522660" level="INFO">Current page contains element 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:32:56.506655" elapsed="0.016163"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:56.523349" level="INFO">Verifying element 'id=new-customer' contains exact text 'New Customer'.</msg>
+<arg>id=new-customer</arg>
+<arg>New Customer</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:32:56.523069" elapsed="0.018943"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:56.022109" elapsed="0.520028"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:56.021395" elapsed="0.520789"/>
+</branch>
+<branch type="ELSE IF" condition="$scenario == 'empty'">
+<kw name="Login Page Loads" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:32:56.542515" elapsed="0.000044"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:32:56.542248" elapsed="0.000357"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Wrong Argument</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:32:56.542810" elapsed="0.000036"/>
+</kw>
+<kw name="Skip" owner="BuiltIn">
+<doc>Skips the rest of the current test.</doc>
+<status status="NOT RUN" start="2026-02-15T22:32:56.542964" elapsed="0.000033"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:32:56.542667" elapsed="0.000374"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:32:56.021331" elapsed="0.521753"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:32:55.906198" elapsed="0.636956"/>
+</kw>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:32:56.544083" elapsed="2.174314"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:56.543704" elapsed="2.175146"/>
+</kw>
+<doc>Docs</doc>
+<tag>1002</tag>
+<tag>Login</tag>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-02-15T22:32:50.645323" elapsed="8.074318"/>
+</test>
+<test id="s1-s1-t3" name="Login should fail with missing credentials" line="33">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:58.727742" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:32:58.726901" elapsed="1.138323"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:32:59.865557" elapsed="0.039211"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:58.725762" elapsed="1.179589"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:32:59.907141" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:32:59.906857" elapsed="1.512095"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:59.906268" elapsed="1.513383"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:32:58.724485" elapsed="2.695638"/>
+</kw>
+<kw name="Click Login link" owner="App">
+<kw name="Click On Sign In Link Button" owner="LandingPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:01.426128" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:01.425359" elapsed="1.198640"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:01.424017" elapsed="1.200219"/>
+</kw>
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:02.625229" elapsed="0.026066"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:02.676067" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:02.651691" elapsed="0.024552"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:02.746723" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:02.676566" elapsed="0.070268"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:02.747293" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:02.747055" elapsed="0.027094"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:02.624650" elapsed="0.149704"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'remember me'">
+<kw name="Login page loads with email pre-populated" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:02.774985" elapsed="0.000058"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:02.774498" elapsed="0.000599"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:02.774457" elapsed="0.000700"/>
+</if>
+<arg>normal</arg>
+<status status="PASS" start="2026-02-15T22:33:01.422406" elapsed="1.352836"/>
+</kw>
+<kw name="Leave login credentials empty" owner="App">
+<kw name="Leave Fields empty" owner="LoginPage">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-15T22:33:02.777167" level="INFO">BACK LATER TO THIS</msg>
+<arg>BACK LATER TO THIS</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-15T22:33:02.776783" elapsed="0.000506"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:02.776472" elapsed="0.000919"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:02.775880" elapsed="0.001583"/>
+</kw>
+<kw name="Click Submit button" owner="App">
+<kw name="Click On Submit Button" owner="LoginPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:02.779803" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:02.779417" elapsed="0.198448"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:02.778938" elapsed="0.199295"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'valid'">
+<kw name="Contact Page Loaded" owner="ContactPage">
+<status status="NOT RUN" start="2026-02-15T22:33:02.979576" elapsed="0.000141"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:02.978554" elapsed="0.001318"/>
+</branch>
+<branch type="ELSE IF" condition="$scenario == 'empty'">
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:02.981794" elapsed="0.029569"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:03.044059" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:03.011926" elapsed="0.032410"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:03.122380" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:03.044868" elapsed="0.077645"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:03.123079" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:03.122775" elapsed="0.021568"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:02.980895" elapsed="0.163599"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:02.980038" elapsed="0.164502"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Wrong Argument</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:03.144755" elapsed="0.000039"/>
+</kw>
+<kw name="Skip" owner="BuiltIn">
+<doc>Skips the rest of the current test.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:03.144905" elapsed="0.000032"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:03.144595" elapsed="0.000385"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:02.978468" elapsed="0.166554"/>
+</if>
+<arg>empty</arg>
+<status status="PASS" start="2026-02-15T22:33:02.778306" elapsed="0.366775"/>
+</kw>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:33:03.145898" elapsed="2.147045"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:03.145577" elapsed="2.147838"/>
+</kw>
+<doc>Docs</doc>
+<tag>1003</tag>
+<tag>Functional</tag>
+<tag>Login</tag>
+<status status="PASS" start="2026-02-15T22:32:58.722286" elapsed="6.571916"/>
+</test>
+<test id="s1-s1-t4" name="Remember me checkbox should persist email address" line="40">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:05.302109" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:05.301317" elapsed="0.934313"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:33:06.236069" elapsed="0.027250"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:05.300254" elapsed="0.963193"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:06.264136" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:06.263961" elapsed="2.582821"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:06.263644" elapsed="2.583915"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:05.299077" elapsed="3.549014"/>
+</kw>
+<kw name="Click Login link" owner="App">
+<kw name="Click On Sign In Link Button" owner="LandingPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:08.853337" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:08.852412" elapsed="1.671059"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:08.851526" elapsed="1.672580"/>
+</kw>
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:10.526082" elapsed="0.036339"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:10.586439" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:10.562809" elapsed="0.023897"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:10.657406" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:10.587853" elapsed="0.069756"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:10.658423" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:10.657968" elapsed="0.069502"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:10.524938" elapsed="0.202944"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'remember me'">
+<kw name="Login page loads with email pre-populated" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:10.729475" elapsed="0.000157"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:10.728369" elapsed="0.001424"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:10.728259" elapsed="0.001716"/>
+</if>
+<arg>normal</arg>
+<status status="PASS" start="2026-02-15T22:33:08.850225" elapsed="1.879985"/>
+</kw>
+<kw name="Type valid login credentials" owner="App">
+<kw name="Type A Valid Login" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:10.737264" level="INFO">Typing text 'admin@admin.com' into text field 'id=email-id'.</msg>
+<arg>id=email-id</arg>
+<arg>${login}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:10.736150" elapsed="0.419981"/>
+</kw>
+<arg>${login}</arg>
+<status status="PASS" start="2026-02-15T22:33:10.734152" elapsed="0.422151"/>
+</kw>
+<kw name="Type A Valid Password" owner="LoginPage">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:11.157388" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-02-15T22:33:11.214495" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:11.157064" elapsed="0.136787"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2026-02-15T22:33:11.156594" elapsed="0.137491"/>
+</kw>
+<arg>${LOGIN}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-02-15T22:33:10.731642" elapsed="0.562595"/>
+</kw>
+<kw name="Click Remember me checkbox" owner="App">
+<kw name="Select Remember Me Option" owner="LoginPage">
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:11.296714" level="INFO">Selecting checkbox 'id=remember'.</msg>
+<arg>id=remember</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:11.296272" elapsed="0.399540"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:11.295734" elapsed="0.400268"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:11.295064" elapsed="0.401169"/>
+</kw>
+<kw name="Click Submit button" owner="App">
+<kw name="Click On Submit Button" owner="LoginPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:11.698503" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:11.698091" elapsed="0.219956"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:11.697598" elapsed="0.220814"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'valid'">
+<kw name="Contact Page Loaded" owner="ContactPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Our Happy Customers</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:11.920570" elapsed="0.426214"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:12.366734" level="INFO">Current page contains text 'Our Happy Customers'.</msg>
+<arg>Our Happy Customers</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:12.347122" elapsed="0.019791"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:12.394637" level="INFO">Current page contains element 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:12.367239" elapsed="0.027577"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:12.395565" level="INFO">Verifying element 'id=new-customer' contains exact text 'New Customer'.</msg>
+<arg>id=new-customer</arg>
+<arg>New Customer</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:12.395139" elapsed="0.034069"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:11.919639" elapsed="0.509815"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:11.918703" elapsed="0.510861"/>
+</branch>
+<branch type="ELSE IF" condition="$scenario == 'empty'">
+<kw name="Login Page Loads" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:12.430150" elapsed="0.000087"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:12.429675" elapsed="0.000647"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Wrong Argument</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:12.430703" elapsed="0.000078"/>
+</kw>
+<kw name="Skip" owner="BuiltIn">
+<doc>Skips the rest of the current test.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:12.431004" elapsed="0.000063"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:12.430415" elapsed="0.000781"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:11.918625" elapsed="0.512656"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:33:11.696994" elapsed="0.734412"/>
+</kw>
+<kw name="Click Logout link" owner="App">
+<kw name="Click On Sign Out" owner="ContactPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:12.434196" level="INFO">Clicking link 'Sign Out'.</msg>
+<arg>Sign Out</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:12.433793" elapsed="0.557347"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:12.433257" elapsed="0.558153"/>
+</kw>
+<kw name="Sign Out Page Loaded" owner="SignOutPage">
+<kw name="Verify Sign Out Page Header Text" owner="SignOutPage">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:13.028394" level="INFO">Current page contains text 'Signed Out'.</msg>
+<arg>Signed Out</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:12.993173" elapsed="0.035571"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:12.992593" elapsed="0.036596"/>
+</kw>
+<kw name="Verify Sign Out Page Sub Header Text" owner="SignOutPage">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:13.080483" level="INFO">Current page contains text 'Thank you for using the CRM. See you next time!'.</msg>
+<arg>Thank you for using the CRM. See you next time!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:13.030956" elapsed="0.049834"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:13.029892" elapsed="0.051259"/>
+</kw>
+<kw name="Sign Out Page Should Contain Sign In Button" owner="SignOutPage">
+<kw name="Page Should Contain Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:13.135033" level="INFO">Current page contains link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Verifies link identified by ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:13.082697" elapsed="0.052695"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:13.081766" elapsed="0.054021"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:12.991866" elapsed="0.144199"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:12.432383" elapsed="0.703974"/>
+</kw>
+<kw name="Click Login link" owner="App">
+<kw name="Click On Sign In Link Button" owner="LandingPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:13.141017" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:13.140320" elapsed="0.436397"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:13.139352" elapsed="0.437652"/>
+</kw>
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:13.578005" elapsed="0.016571"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:13.632782" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:13.594940" elapsed="0.038211"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:13.767658" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:13.634095" elapsed="0.133907"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:13.769563" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:13.768685" elapsed="0.067530"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:13.577412" elapsed="0.259370"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'remember me'">
+<kw name="Login page loads with email pre-populated" owner="LoginPage">
+<kw name="Run Keyword And Continue On Failure" owner="BuiltIn">
+<kw name="Login Field Should be pre-populated" owner="LoginPage">
+<kw name="Textfield Value Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:14.124051" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-19.png"&gt;&lt;img src="selenium-screenshot-19.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-15T22:33:14.124534" level="FAIL">Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.</msg>
+<arg>id=email-id</arg>
+<arg>${LOGIN}</arg>
+<doc>Verifies text field ``locator`` has exactly text ``expected``.</doc>
+<status status="FAIL" start="2026-02-15T22:33:13.842489" elapsed="0.319905">Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.</status>
+</kw>
+<status status="FAIL" start="2026-02-15T22:33:13.841344" elapsed="0.321442">Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.</status>
+</kw>
+<arg>Login Field Should be pre-populated</arg>
+<doc>Runs the keyword and continues execution even if a failure occurs.</doc>
+<status status="FAIL" start="2026-02-15T22:33:13.839655" elapsed="0.323324">Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.</status>
+</kw>
+<kw name="Run Keyword And Continue On Failure" owner="BuiltIn">
+<kw name="Password Field Should be pre-populated" owner="LoginPage">
+<kw name="Textfield Value Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:14.382133" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-20.png"&gt;&lt;img src="selenium-screenshot-20.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-15T22:33:14.382554" level="FAIL">Value of text field 'id=password' should have been '123' but was ''.</msg>
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Verifies text field ``locator`` has exactly text ``expected``.</doc>
+<status status="FAIL" start="2026-02-15T22:33:14.164736" elapsed="0.219473">Value of text field 'id=password' should have been '123' but was ''.</status>
+</kw>
+<status status="FAIL" start="2026-02-15T22:33:14.164203" elapsed="0.220361">Value of text field 'id=password' should have been '123' but was ''.</status>
+</kw>
+<arg>Password Field Should be pre-populated</arg>
+<doc>Runs the keyword and continues execution even if a failure occurs.</doc>
+<status status="FAIL" start="2026-02-15T22:33:14.163352" elapsed="0.221407">Value of text field 'id=password' should have been '123' but was ''.</status>
+</kw>
+<status status="FAIL" start="2026-02-15T22:33:13.838601" elapsed="0.546450">Several failures occurred:
+
+1) Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.
+
+2) Value of text field 'id=password' should have been '123' but was ''.</status>
+</kw>
+<status status="FAIL" start="2026-02-15T22:33:13.837265" elapsed="0.547966">Several failures occurred:
+
+1) Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.
+
+2) Value of text field 'id=password' should have been '123' but was ''.</status>
+</branch>
+<status status="FAIL" start="2026-02-15T22:33:13.837097" elapsed="0.548270">Several failures occurred:
+
+1) Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.
+
+2) Value of text field 'id=password' should have been '123' but was ''.</status>
+</if>
+<arg>remember me</arg>
+<status status="FAIL" start="2026-02-15T22:33:13.137946" elapsed="1.247662">Several failures occurred:
+
+1) Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.
+
+2) Value of text field 'id=password' should have been '123' but was ''.</status>
+</kw>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:33:14.387259" elapsed="2.184325"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:14.386612" elapsed="2.185434"/>
+</kw>
+<doc>Docs</doc>
+<tag>1003.1</tag>
+<tag>Functional</tag>
+<tag>Login</tag>
+<status status="FAIL" start="2026-02-15T22:33:05.296902" elapsed="11.275976">Several failures occurred:
+
+1) Value of text field 'id=email-id' should have been 'admin@admin.com' but was ''.
+
+2) Value of text field 'id=password' should have been '123' but was ''.</status>
+</test>
+<test id="s1-s1-t5" name="Should be able to log out" line="50">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:16.581156" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:16.580316" elapsed="1.041179"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:33:17.622053" elapsed="0.039983"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:16.579258" elapsed="1.082967"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:17.663222" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:17.662963" elapsed="1.271005"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:17.662538" elapsed="1.271872"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:16.578061" elapsed="2.356553"/>
+</kw>
+<kw name="Click Login link" owner="App">
+<kw name="Click On Sign In Link Button" owner="LandingPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:18.937527" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:18.937079" elapsed="0.656563"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:18.936375" elapsed="0.657422"/>
+</kw>
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:19.594444" elapsed="0.017298"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:19.629521" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:19.612032" elapsed="0.017622"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:19.712286" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:19.629959" elapsed="0.082988"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:19.715998" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:19.714228" elapsed="0.071415"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:19.594073" elapsed="0.192027"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'remember me'">
+<kw name="Login page loads with email pre-populated" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:19.787927" elapsed="0.000247"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:19.786561" elapsed="0.001842"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:19.786447" elapsed="0.002160"/>
+</if>
+<arg>normal</arg>
+<status status="PASS" start="2026-02-15T22:33:18.935493" elapsed="0.853366"/>
+</kw>
+<kw name="Type valid login credentials" owner="App">
+<kw name="Type A Valid Login" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:19.793979" level="INFO">Typing text 'admin@admin.com' into text field 'id=email-id'.</msg>
+<arg>id=email-id</arg>
+<arg>${login}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:19.793093" elapsed="0.481808"/>
+</kw>
+<arg>${login}</arg>
+<status status="PASS" start="2026-02-15T22:33:19.791872" elapsed="0.483307"/>
+</kw>
+<kw name="Type A Valid Password" owner="LoginPage">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:20.276890" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-02-15T22:33:20.360579" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:20.276380" elapsed="0.200630"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2026-02-15T22:33:20.275620" elapsed="0.201729"/>
+</kw>
+<arg>${LOGIN}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-02-15T22:33:19.790228" elapsed="0.687321"/>
+</kw>
+<kw name="Click Submit button" owner="App">
+<kw name="Click On Submit Button" owner="LoginPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:20.480586" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:20.480159" elapsed="0.349789"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:20.479486" elapsed="0.351305"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'valid'">
+<kw name="Contact Page Loaded" owner="ContactPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Our Happy Customers</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:20.838324" elapsed="0.272956"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:21.132615" level="INFO">Current page contains text 'Our Happy Customers'.</msg>
+<arg>Our Happy Customers</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:21.111650" elapsed="0.021163"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:21.154781" level="INFO">Current page contains element 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:21.133194" elapsed="0.021787"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:21.155748" level="INFO">Verifying element 'id=new-customer' contains exact text 'New Customer'.</msg>
+<arg>id=new-customer</arg>
+<arg>New Customer</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:21.155312" elapsed="0.032183"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:20.833977" elapsed="0.353740"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:20.831752" elapsed="0.356060"/>
+</branch>
+<branch type="ELSE IF" condition="$scenario == 'empty'">
+<kw name="Login Page Loads" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:21.188404" elapsed="0.000078"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:21.187957" elapsed="0.000612"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Wrong Argument</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:21.188932" elapsed="0.000071"/>
+</kw>
+<kw name="Skip" owner="BuiltIn">
+<doc>Skips the rest of the current test.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:21.189281" elapsed="0.000067"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:21.188672" elapsed="0.000764"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:20.831563" elapsed="0.357953"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:33:20.478647" elapsed="0.710988"/>
+</kw>
+<kw name="Click Logout link" owner="App">
+<kw name="Click On Sign Out" owner="ContactPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:21.191976" level="INFO">Clicking link 'Sign Out'.</msg>
+<arg>Sign Out</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:21.191551" elapsed="0.528427"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:21.191007" elapsed="0.529418"/>
+</kw>
+<kw name="Sign Out Page Loaded" owner="SignOutPage">
+<kw name="Verify Sign Out Page Header Text" owner="SignOutPage">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:21.778559" level="INFO">Current page contains text 'Signed Out'.</msg>
+<arg>Signed Out</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:21.723776" elapsed="0.055139"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:21.722414" elapsed="0.056917"/>
+</kw>
+<kw name="Verify Sign Out Page Sub Header Text" owner="SignOutPage">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:21.843300" level="INFO">Current page contains text 'Thank you for using the CRM. See you next time!'.</msg>
+<arg>Thank you for using the CRM. See you next time!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:21.782315" elapsed="0.061344"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:21.780347" elapsed="0.063729"/>
+</kw>
+<kw name="Sign Out Page Should Contain Sign In Button" owner="SignOutPage">
+<kw name="Page Should Contain Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:21.896381" level="INFO">Current page contains link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Verifies link identified by ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:21.845807" elapsed="0.050936"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:21.844757" elapsed="0.052496"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:21.721223" elapsed="0.176319"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:21.190309" elapsed="0.707490"/>
+</kw>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:33:21.902363" elapsed="2.223641"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:21.899937" elapsed="2.226531"/>
+</kw>
+<doc>Docs</doc>
+<tag>1004</tag>
+<tag>Functional</tag>
+<tag>Login</tag>
+<status status="PASS" start="2026-02-15T22:33:16.575942" elapsed="7.551299"/>
+</test>
+<test id="s1-s1-t6" name="Customers page should display multiple customers" line="58">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:24.135205" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:24.134373" elapsed="1.015605"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:33:25.150329" elapsed="0.038594"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:24.133280" elapsed="1.055840"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:25.190217" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:25.189953" elapsed="1.324904"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:25.189446" elapsed="1.325733"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:24.132010" elapsed="2.383398"/>
+</kw>
+<kw name="Click Login link" owner="App">
+<kw name="Click On Sign In Link Button" owner="LandingPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:26.518743" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:26.518139" elapsed="1.174420"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:26.517274" elapsed="1.175541"/>
+</kw>
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:27.693927" elapsed="0.033574"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:27.748588" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:27.727905" elapsed="0.020833"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:27.801419" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:27.749002" elapsed="0.052520"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:27.801943" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:27.801700" elapsed="0.024840"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:27.693270" elapsed="0.133394"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'remember me'">
+<kw name="Login page loads with email pre-populated" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:27.827282" elapsed="0.000088"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:27.826784" elapsed="0.000680"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:27.826754" elapsed="0.000810"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:33:26.516545" elapsed="1.311152"/>
+</kw>
+<kw name="Type valid login credentials" owner="App">
+<kw name="Type A Valid Login" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:27.830820" level="INFO">Typing text 'admin@admin.com' into text field 'id=email-id'.</msg>
+<arg>id=email-id</arg>
+<arg>${login}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:27.830273" elapsed="0.284410"/>
+</kw>
+<arg>${login}</arg>
+<status status="PASS" start="2026-02-15T22:33:27.829557" elapsed="0.285309"/>
+</kw>
+<kw name="Type A Valid Password" owner="LoginPage">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:28.116347" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-02-15T22:33:28.161063" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:28.115712" elapsed="0.141015"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2026-02-15T22:33:28.115178" elapsed="0.141779"/>
+</kw>
+<arg>${LOGIN}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-02-15T22:33:27.828543" elapsed="0.428569"/>
+</kw>
+<kw name="Click Submit button" owner="App">
+<kw name="Click On Submit Button" owner="LoginPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:28.259905" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:28.259473" elapsed="0.365885"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:28.258924" elapsed="0.366900"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'valid'">
+<kw name="Contact Page Loaded" owner="ContactPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Our Happy Customers</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:28.630463" elapsed="0.289650"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:28.938979" level="INFO">Current page contains text 'Our Happy Customers'.</msg>
+<arg>Our Happy Customers</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:28.920495" elapsed="0.018653"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:28.953668" level="INFO">Current page contains element 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:28.939397" elapsed="0.014402"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:28.954293" level="INFO">Verifying element 'id=new-customer' contains exact text 'New Customer'.</msg>
+<arg>id=new-customer</arg>
+<arg>New Customer</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:28.954019" elapsed="0.019040"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:28.627551" elapsed="0.345634"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:28.626273" elapsed="0.346959"/>
+</branch>
+<branch type="ELSE IF" condition="$scenario == 'empty'">
+<kw name="Login Page Loads" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:28.973568" elapsed="0.000079"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:28.973286" elapsed="0.000410"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Wrong Argument</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:28.973884" elapsed="0.000036"/>
+</kw>
+<kw name="Skip" owner="BuiltIn">
+<doc>Skips the rest of the current test.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:28.974032" elapsed="0.000031"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:28.973743" elapsed="0.000363"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:28.626165" elapsed="0.347982"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:33:28.258256" elapsed="0.715953"/>
+</kw>
+<kw name="Examine customers grid for multiple records" owner="App">
+<kw name="The contact page should contains a grid" owner="ContactPage">
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:28.987780" level="INFO">Current page contains element 'id=customers'.</msg>
+<arg>id=customers</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:28.975296" elapsed="0.012598"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:28.975036" elapsed="0.012969"/>
+</kw>
+<kw name="The Contact Grid Should Contain More Than 1 Row" owner="ContactPage">
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:29.000963" level="INFO">${count_contact} = 6</msg>
+<var>${count_contact}</var>
+<arg>css:tbody&gt;tr</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:28.988560" elapsed="0.012455"/>
+</kw>
+<if>
+<branch type="IF" condition="$count_contact &gt; 1">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-15T22:33:29.001742" level="INFO">Test OK</msg>
+<arg>Test OK</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-15T22:33:29.001426" elapsed="0.000390"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:29.001151" elapsed="0.000724"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>${count_contact} row has been found</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:29.002061" elapsed="0.000036"/>
+</kw>
+<kw name="Fail" owner="BuiltIn">
+<doc>Fails the test with the given message and optionally alters its tags.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:29.002210" elapsed="0.000037"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:29.001927" elapsed="0.000371"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:29.001121" elapsed="0.001217"/>
+</if>
+<status status="PASS" start="2026-02-15T22:33:28.988282" elapsed="0.014126"/>
+</kw>
+<kw name="The Max Number Of Contact Should Be Six" owner="ContactPage">
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:29.011896" level="INFO">${count_contact} = 6</msg>
+<var>${count_contact}</var>
+<arg>css:tbody&gt;tr</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:29.002950" elapsed="0.009000"/>
+</kw>
+<if>
+<branch type="IF" condition="&quot;${count_contact}&quot; == &quot;6&quot;">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-15T22:33:29.012675" level="INFO">Test OK</msg>
+<arg>Test OK</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-15T22:33:29.012374" elapsed="0.000360"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:29.012088" elapsed="0.000705"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>${count_contact} rows have been instead</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:29.012968" elapsed="0.000034"/>
+</kw>
+<kw name="Fail" owner="BuiltIn">
+<doc>Fails the test with the given message and optionally alters its tags.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:29.013113" elapsed="0.000033"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:29.012844" elapsed="0.000355"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:29.012057" elapsed="0.001181"/>
+</if>
+<status status="PASS" start="2026-02-15T22:33:29.002665" elapsed="0.010636"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:28.974633" elapsed="0.038731"/>
+</kw>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:33:29.014239" elapsed="2.145665"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:29.013914" elapsed="2.146419"/>
+</kw>
+<doc>Docs</doc>
+<tag>1005</tag>
+<tag>Contacts</tag>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-02-15T22:33:24.129817" elapsed="7.031343"/>
+</test>
+<test id="s1-s1-t7" name="Should be able to add new customer" line="66">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:31.168522" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:31.167785" elapsed="0.958152"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:33:32.126361" elapsed="0.032648"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:31.166829" elapsed="0.992321"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:32.159891" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:32.159709" elapsed="1.029747"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:32.159374" elapsed="1.030290"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:31.165737" elapsed="2.024056"/>
+</kw>
+<kw name="Click Login link" owner="App">
+<kw name="Click On Sign In Link Button" owner="LandingPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:33.192044" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:33.191500" elapsed="1.019872"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:33.190848" elapsed="1.020725"/>
+</kw>
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:34.212189" elapsed="0.015213"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:34.242706" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:34.227652" elapsed="0.015154"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:34.283285" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:34.242987" elapsed="0.040403"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:34.284155" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:34.283697" elapsed="0.042402"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:34.211854" elapsed="0.114567"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'remember me'">
+<kw name="Login page loads with email pre-populated" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:34.327173" elapsed="0.000112"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:34.326585" elapsed="0.000775"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:34.326540" elapsed="0.000900"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:33:33.190367" elapsed="1.137175"/>
+</kw>
+<kw name="Type valid login credentials" owner="App">
+<kw name="Type A Valid Login" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:34.330241" level="INFO">Typing text 'admin@admin.com' into text field 'id=email-id'.</msg>
+<arg>id=email-id</arg>
+<arg>${login}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:34.329733" elapsed="0.376461"/>
+</kw>
+<arg>${login}</arg>
+<status status="PASS" start="2026-02-15T22:33:34.329082" elapsed="0.377386"/>
+</kw>
+<kw name="Type A Valid Password" owner="LoginPage">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:34.708040" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-02-15T22:33:34.787485" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:34.707572" elapsed="0.178646"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2026-02-15T22:33:34.706893" elapsed="0.179549"/>
+</kw>
+<arg>${LOGIN}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-02-15T22:33:34.328223" elapsed="0.558367"/>
+</kw>
+<kw name="Click Submit button" owner="App">
+<kw name="Click On Submit Button" owner="LoginPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:34.889217" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:34.888825" elapsed="0.310522"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:34.888234" elapsed="0.311604"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'valid'">
+<kw name="Contact Page Loaded" owner="ContactPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Our Happy Customers</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:35.204318" elapsed="0.198900"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:35.443839" level="INFO">Current page contains text 'Our Happy Customers'.</msg>
+<arg>Our Happy Customers</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:35.404023" elapsed="0.040173"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:35.469419" level="INFO">Current page contains element 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:35.444848" elapsed="0.024790"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:35.470482" level="INFO">Verifying element 'id=new-customer' contains exact text 'New Customer'.</msg>
+<arg>id=new-customer</arg>
+<arg>New Customer</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:35.470006" elapsed="0.031891"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:35.201568" elapsed="0.300557"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:35.200262" elapsed="0.301956"/>
+</branch>
+<branch type="ELSE IF" condition="$scenario == 'empty'">
+<kw name="Login Page Loads" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:35.502728" elapsed="0.000080"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:35.502327" elapsed="0.000565"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Wrong Argument</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:35.503408" elapsed="0.000081"/>
+</kw>
+<kw name="Skip" owner="BuiltIn">
+<doc>Skips the rest of the current test.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:35.503717" elapsed="0.000065"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:35.502979" elapsed="0.000892"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:35.200141" elapsed="0.303811"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:33:34.887499" elapsed="0.616570"/>
+</kw>
+<kw name="Click New Customer button" owner="App">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:35.506381" level="INFO">Clicking link 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:35.505513" elapsed="0.581007"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:36.119722" level="INFO">Current page contains text 'Add Customer'.</msg>
+<arg>Add Customer</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:36.087037" elapsed="0.032889"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:35.504779" elapsed="0.615364"/>
+</kw>
+<kw name="Type customer email" owner="App">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:36.122268" level="INFO">Typing text 'Miloud@yahoo.fr' into text field 'id=EmailAddress'.</msg>
+<arg>id=EmailAddress</arg>
+<arg>Miloud@yahoo.fr</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:36.121596" elapsed="0.508726"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:36.120925" elapsed="0.510082"/>
+</kw>
+<kw name="Type customer first name" owner="App">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:36.635257" level="INFO">Typing text 'Miloud' into text field 'id=FirstName'.</msg>
+<arg>id=FirstName</arg>
+<arg>Miloud</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:36.634238" elapsed="0.347385"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:36.632460" elapsed="0.349459"/>
+</kw>
+<kw name="Type customer last name" owner="App">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:36.985105" level="INFO">Typing text 'Bennani' into text field 'id=LastName'.</msg>
+<arg>id=LastName</arg>
+<arg>Bennani</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:36.984478" elapsed="0.332016"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:36.982903" elapsed="0.333954"/>
+</kw>
+<kw name="Type customer city" owner="App">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:37.319870" level="INFO">Typing text 'Washinton DC' into text field 'id=City'.</msg>
+<arg>id=City</arg>
+<arg>Washinton DC</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:37.319244" elapsed="0.271491"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:37.317879" elapsed="0.273163"/>
+</kw>
+<kw name="Select customer state" owner="App">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:37.593813" level="INFO">Clicking element 'id=StateOrRegion'.</msg>
+<arg>id=StateOrRegion</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:37.593287" elapsed="0.241920"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:37.836356" level="INFO">Selecting options from selection list 'id=StateOrRegion' by value WA.</msg>
+<arg>id=StateOrRegion</arg>
+<arg>WA</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2026-02-15T22:33:37.835736" elapsed="0.244201"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:37.592497" elapsed="0.487814"/>
+</kw>
+<kw name="Select gender" owner="App">
+<kw name="Select Radio Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:38.082129" level="INFO">Selecting 'male' from radio button 'gender'.</msg>
+<arg>gender</arg>
+<arg>male</arg>
+<doc>Sets the radio button group ``group_name`` to ``value``.</doc>
+<status status="PASS" start="2026-02-15T22:33:38.081808" elapsed="0.266584"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:38.081120" elapsed="0.267732"/>
+</kw>
+<kw name="Optionally check promotion checkbox" owner="App">
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:38.352731" level="INFO">Selecting checkbox 'xpath://input[@type='checkbox']'.</msg>
+<arg>xpath://input[@type='checkbox']</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:38.351764" elapsed="0.325069"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:38.350607" elapsed="0.326624"/>
+</kw>
+<kw name="Click &quot;Submit&quot; button" owner="App">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:38.681546" level="INFO">Clicking button 'Submit'.</msg>
+<arg>Submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:38.680738" elapsed="0.589969"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:39.297211" level="INFO">Current page contains element 'id=Success'.</msg>
+<arg>id=Success</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:39.271130" elapsed="0.026286"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:39.331383" level="INFO">Current page contains text 'Success! New customer added.'.</msg>
+<arg>Success! New customer added.</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:39.297926" elapsed="0.033659"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:38.679368" elapsed="0.652451"/>
+</kw>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:33:39.334957" elapsed="2.286700"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:39.333345" elapsed="2.288776"/>
+</kw>
+<doc>Docs</doc>
+<tag>1006</tag>
+<tag>Contacts</tag>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-02-15T22:33:31.163733" elapsed="10.459152"/>
+</test>
+<test id="s1-s1-t8" name="Should be able to cancel adding new customer" line="82">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:41.630902" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:41.630072" elapsed="1.137629"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:33:42.768253" elapsed="0.044800"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:41.629004" elapsed="1.184254"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:42.814418" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:42.814155" elapsed="2.192598"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:42.813633" elapsed="2.193543"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:41.627713" elapsed="3.379758"/>
+</kw>
+<kw name="Click Login link" owner="App">
+<kw name="Click On Sign In Link Button" owner="LandingPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:45.011312" level="INFO">Clicking link 'Sign In'.</msg>
+<arg>Sign In</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:45.010390" elapsed="0.910040"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:45.009799" elapsed="0.910898"/>
+</kw>
+<kw name="Login Page Loads" owner="LoginPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:45.921928" elapsed="0.028132"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:45.970039" level="INFO">Current page contains text 'Login'.</msg>
+<arg>Login</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:45.950454" elapsed="0.019723"/>
+</kw>
+<kw name="Page Should Contain Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:46.017141" level="INFO">Current page contains button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Verifies button ``locator`` is found from current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:45.970450" elapsed="0.046883"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:46.018150" level="INFO">Verifying element 'id=submit-id' contains exact text 'Submit'.</msg>
+<arg>id=submit-id</arg>
+<arg>Submit</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:46.017715" elapsed="0.055797"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:45.921225" elapsed="0.152692"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'remember me'">
+<kw name="Login page loads with email pre-populated" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:46.075463" elapsed="0.000177"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:46.074295" elapsed="0.001531"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:46.074173" elapsed="0.001856"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:33:45.008860" elapsed="1.067423"/>
+</kw>
+<kw name="Type valid login credentials" owner="App">
+<kw name="Type A Valid Login" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:46.081346" level="INFO">Typing text 'admin@admin.com' into text field 'id=email-id'.</msg>
+<arg>id=email-id</arg>
+<arg>${login}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:46.080552" elapsed="0.426799"/>
+</kw>
+<arg>${login}</arg>
+<status status="PASS" start="2026-02-15T22:33:46.079443" elapsed="0.428279"/>
+</kw>
+<kw name="Type A Valid Password" owner="LoginPage">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:46.509754" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-02-15T22:33:46.564094" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:46.509282" elapsed="0.114359"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2026-02-15T22:33:46.508569" elapsed="0.115272"/>
+</kw>
+<arg>${LOGIN}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-02-15T22:33:46.077842" elapsed="0.546164"/>
+</kw>
+<kw name="Click Submit button" owner="App">
+<kw name="Click On Submit Button" owner="LoginPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:46.626662" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>id=submit-id</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:46.626273" elapsed="1.552009"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:46.625715" elapsed="1.552829"/>
+</kw>
+<if>
+<branch type="IF" condition="$scenario == 'valid'">
+<kw name="Contact Page Loaded" owner="ContactPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Our Happy Customers</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:48.180244" elapsed="0.026112"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:48.221754" level="INFO">Current page contains text 'Our Happy Customers'.</msg>
+<arg>Our Happy Customers</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:48.206676" elapsed="0.015192"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:48.235554" level="INFO">Current page contains element 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:48.222082" elapsed="0.013582"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:48.236128" level="INFO">Verifying element 'id=new-customer' contains exact text 'New Customer'.</msg>
+<arg>id=new-customer</arg>
+<arg>New Customer</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:48.235877" elapsed="0.019035"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:48.179509" elapsed="0.075549"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:48.178765" elapsed="0.076346"/>
+</branch>
+<branch type="ELSE IF" condition="$scenario == 'empty'">
+<kw name="Login Page Loads" owner="LoginPage">
+<status status="NOT RUN" start="2026-02-15T22:33:48.255419" elapsed="0.000044"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:48.255172" elapsed="0.000335"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<arg>Wrong Argument</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:48.255717" elapsed="0.000039"/>
+</kw>
+<kw name="Skip" owner="BuiltIn">
+<doc>Skips the rest of the current test.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:48.255868" elapsed="0.000031"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:48.255555" elapsed="0.000389"/>
+</branch>
+<status status="PASS" start="2026-02-15T22:33:48.178705" elapsed="0.077280"/>
+</if>
+<arg>valid</arg>
+<status status="PASS" start="2026-02-15T22:33:46.624992" elapsed="1.631061"/>
+</kw>
+<kw name="Click New Customer button Then back to contact page" owner="App">
+<kw name="Click New Customer button" owner="App">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:48.257758" level="INFO">Clicking link 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:48.257413" elapsed="0.863102"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:49.158682" level="INFO">Current page contains text 'Add Customer'.</msg>
+<arg>Add Customer</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:49.120908" elapsed="0.037967"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:48.256964" elapsed="0.902127"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:49.159810" level="INFO">Clicking link 'Cancel'.</msg>
+<arg>Cancel</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-15T22:33:49.159400" elapsed="0.691110"/>
+</kw>
+<kw name="Contact Page Loaded" owner="ContactPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Our Happy Customers</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:49.851556" elapsed="0.016415"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:49.891749" level="INFO">Current page contains text 'Our Happy Customers'.</msg>
+<arg>Our Happy Customers</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-15T22:33:49.868354" elapsed="0.023581"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:49.909037" level="INFO">Current page contains element 'id=new-customer'.</msg>
+<arg>id=new-customer</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-02-15T22:33:49.892339" elapsed="0.016885"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:49.910019" level="INFO">Verifying element 'id=new-customer' contains exact text 'New Customer'.</msg>
+<arg>id=new-customer</arg>
+<arg>New Customer</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-02-15T22:33:49.909567" elapsed="0.037929"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:49.850999" elapsed="0.096765"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:48.256516" elapsed="1.691418"/>
+</kw>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:33:49.950223" elapsed="2.188784"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:49.949237" elapsed="2.190220"/>
+</kw>
+<doc>Docs</doc>
+<tag>1007</tag>
+<tag>Contacts</tag>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-02-15T22:33:41.625570" elapsed="10.514690"/>
+</test>
+<test id="s1-s1-t9" name="Test Some Loops" line="91">
+<kw name="Start Test" owner="Common" type="SETUP">
+<kw name="Open web browser" owner="Common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:52.148042" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:52.147239" elapsed="1.194027"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-15T22:33:53.341643" elapsed="0.048303"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:52.146139" elapsed="1.244064"/>
+</kw>
+<kw name="Navigate to home page address" owner="Common">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-15T22:33:53.391702" level="INFO">Opening url 'https://automationplayground.com/crm/index.html'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-15T22:33:53.391327" elapsed="1.028880"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:53.390623" elapsed="1.029815"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:52.144940" elapsed="2.275684"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-15T22:33:54.423276" level="INFO">${i} = 1</msg>
+<var>${i}</var>
+<arg>${1}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-15T22:33:54.421184" elapsed="0.002175"/>
+</kw>
+<while condition="$i == 1 OR $i == 2">
+<iter>
+<kw name="Log" owner="BuiltIn">
+<arg>Hello</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:54.425203" elapsed="0.000160"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${i}</var>
+<arg>${{$i + 1}}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-15T22:33:54.425750" elapsed="0.000098"/>
+</kw>
+<status status="NOT RUN" start="2026-02-15T22:33:54.423985" elapsed="0.002005"/>
+</iter>
+<msg time="2026-02-15T22:33:54.426116" level="FAIL">Invalid WHILE loop condition: Evaluating expression '$i == 1 OR $i == 2' failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</msg>
+<status status="FAIL" start="2026-02-15T22:33:54.423961" elapsed="0.002283">Invalid WHILE loop condition: Evaluating expression '$i == 1 OR $i == 2' failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</status>
+</while>
+<kw name="End Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-15T22:33:54.427984" elapsed="2.195934"/>
+</kw>
+<status status="PASS" start="2026-02-15T22:33:54.427320" elapsed="2.197040"/>
+</kw>
+<doc>testing loops</doc>
+<tag>Current</tag>
+<status status="FAIL" start="2026-02-15T22:33:52.142873" elapsed="4.482303">Invalid WHILE loop condition: Evaluating expression '$i == 1 OR $i == 2' failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</status>
+</test>
+<doc>The main Test Suite file</doc>
+<status status="FAIL" start="2026-02-15T22:32:42.308236" elapsed="74.320916"/>
+</suite>
+<status status="FAIL" start="2026-02-15T22:32:42.259154" elapsed="74.375165"/>
+</suite>
+<statistics>
+<total>
+<stat pass="7" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">1001</stat>
+<stat pass="1" fail="0" skip="0">1002</stat>
+<stat pass="1" fail="0" skip="0">1003</stat>
+<stat pass="0" fail="1" skip="0">1003.1</stat>
+<stat pass="1" fail="0" skip="0">1004</stat>
+<stat pass="1" fail="0" skip="0">1005</stat>
+<stat pass="1" fail="0" skip="0">1006</stat>
+<stat pass="1" fail="0" skip="0">1007</stat>
+<stat pass="3" fail="0" skip="0">Contacts</stat>
+<stat pass="0" fail="1" skip="0">Current</stat>
+<stat pass="2" fail="1" skip="0">Functional</stat>
+<stat pass="1" fail="0" skip="0">Home</stat>
+<stat pass="3" fail="1" skip="0">Login</stat>
+<stat pass="5" fail="0" skip="0">Smoke</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="7" fail="2" skip="0">Tests</stat>
+<stat name="TestSuite" id="s1-s1" pass="7" fail="2" skip="0">Tests.TestSuite</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

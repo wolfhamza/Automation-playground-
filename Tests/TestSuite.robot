@@ -3,9 +3,9 @@ Documentation                    The main Test Suite file
 Resource    ../Resources/Common.resource
 Resource    ../Resources/App.resource
 
-#Suite Setup   Common.Test Suite Start
-#Test Setup    Common.Start Test
-#Test Teardown    Common.End Test
+Suite Setup   Common.Test Suite Start
+Test Setup    Common.Start Test
+Test Teardown    Common.End Test
 
 
 *** Variables ***
@@ -88,14 +88,14 @@ Should be able to cancel adding new customer
     App.Click New Customer button Then back to contact page
     
 
-Test Some Loops
-    [Documentation]        testing loops
-    [Tags]    Current
-    ${i}    Set Variable     ${1}
-    WHILE    $i == 1 OR $i == 2
-        log  Hello
-        ${i}    Set Variable     ${{$i + 1}}
-    END
+#Test Some Loops
+#    [Documentation]        testing loops
+#    [Tags]    Current
+#    ${i}    Set Variable     ${1}
+#    WHILE    $i == 1 OR $i == 2
+#        log  Hello
+#        ${i}    Set Variable     ${{$i + 1}}
+#    END
 
 
         
